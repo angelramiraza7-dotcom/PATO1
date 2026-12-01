@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 04070eeee2fee914cbaf890b61b9b832
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3374734920462250829
+    second: Brenda_Trasera_0
+  - first:
+      213: 9181899392803863741
+    second: Brenda_Trasera_1
+  - first:
+      213: 5322245468305785773
+    second: Brenda_Trasera_2
+  - first:
+      213: 9003456351773761955
+    second: Brenda_Trasera_3
+  - first:
+      213: -8207457236520657918
+    second: Brenda_Trasera_4
+  - first:
+      213: -5693806244723469183
+    second: Brenda_Trasera_5
+  - first:
+      213: -8404775848660403949
+    second: Brenda_Trasera_6
+  - first:
+      213: -865193885128692805
+    second: Brenda_Trasera_7
+  - first:
+      213: -3062140804022361349
+    second: Brenda_Trasera_8
+  - first:
+      213: -7518626124126689236
+    second: Brenda_Trasera_9
+  - first:
+      213: -1473320840347517176
+    second: Brenda_Trasera_10
+  - first:
+      213: 3729241604598398821
+    second: Brenda_Trasera_11
+  - first:
+      213: -4711571407797218117
+    second: Brenda_Trasera_12
+  - first:
+      213: 7795943453544758371
+    second: Brenda_Trasera_13
+  - first:
+      213: -3876829528917783760
+    second: Brenda_Trasera_14
+  - first:
+      213: -4894045626757259988
+    second: Brenda_Trasera_15
+  - first:
+      213: 6375195310892527101
+    second: Brenda_Trasera_16
+  - first:
+      213: -6939758646230607776
+    second: Brenda_Trasera_17
+  - first:
+      213: 5192112011813340701
+    second: Brenda_Trasera_18
+  - first:
+      213: -2354526907906014715
+    second: Brenda_Trasera_19
+  - first:
+      213: 4450967034411359136
+    second: Brenda_Trasera_20
+  - first:
+      213: 5595572352782449904
+    second: Brenda_Trasera_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Brenda_Trasera_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 986
+        height: 1390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bccdbe48788a21d0800000000000000
+      internalID: -3374734920462250829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1175
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcf27799d8ac6f70800000000000000
+      internalID: 9181899392803863741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1160
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da38cc11e0a6cd940800000000000000
+      internalID: 5322245468305785773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1162
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1a53e79d3b2fc70800000000000000
+      internalID: 9003456351773761955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_4
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1152
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c1afbd021491e80800000000000000
+      internalID: -8207457236520657918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1009
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1845b5333698bf0b0800000000000000
+      internalID: -5693806244723469183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 906
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31970d365ec3c5b80800000000000000
+      internalID: -8404775848660403949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_7
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 915
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb6017deb63ef3f0800000000000000
+      internalID: -865193885128692805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_8
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 907
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2a404a9271185d0800000000000000
+      internalID: -3062140804022361349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 875
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28e470206978a790800000000000000
+      internalID: -7518626124126689236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 872
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ff7ee6086bd8be0800000000000000
+      internalID: -1473320840347517176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_11
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 859
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ff1b32b7de0c330800000000000000
+      internalID: 3729241604598398821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_12
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 798
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb41c5084c22d9eb0800000000000000
+      internalID: -4711571407797218117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_13
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 782
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c319d2441c03c60800000000000000
+      internalID: 7795943453544758371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 790
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b4c12751cb23ac0800000000000000
+      internalID: -3876829528917783760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_15
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 776
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d5496ae6bd41cb0800000000000000
+      internalID: -4894045626757259988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_16
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 762
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd2c77ab5e397850800000000000000
+      internalID: 6375195310892527101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_17
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 762
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0689a78974601bf90800000000000000
+      internalID: -6939758646230607776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 732
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d164c22ad561e0840800000000000000
+      internalID: 5192112011813340701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_19
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 248
+        width: 31
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502c928804a035fd0800000000000000
+      internalID: -2354526907906014715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_20
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 25
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab10118fe205cd30800000000000000
+      internalID: 4450967034411359136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brenda_Trasera_21
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 7
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc3892886777ad40800000000000000
+      internalID: 5595572352782449904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Brenda_Trasera_0: -3374734920462250829
+      Brenda_Trasera_1: 9181899392803863741
+      Brenda_Trasera_10: -1473320840347517176
+      Brenda_Trasera_11: 3729241604598398821
+      Brenda_Trasera_12: -4711571407797218117
+      Brenda_Trasera_13: 7795943453544758371
+      Brenda_Trasera_14: -3876829528917783760
+      Brenda_Trasera_15: -4894045626757259988
+      Brenda_Trasera_16: 6375195310892527101
+      Brenda_Trasera_17: -6939758646230607776
+      Brenda_Trasera_18: 5192112011813340701
+      Brenda_Trasera_19: -2354526907906014715
+      Brenda_Trasera_2: 5322245468305785773
+      Brenda_Trasera_20: 4450967034411359136
+      Brenda_Trasera_21: 5595572352782449904
+      Brenda_Trasera_3: 9003456351773761955
+      Brenda_Trasera_4: -8207457236520657918
+      Brenda_Trasera_5: -5693806244723469183
+      Brenda_Trasera_6: -8404775848660403949
+      Brenda_Trasera_7: -865193885128692805
+      Brenda_Trasera_8: -3062140804022361349
+      Brenda_Trasera_9: -7518626124126689236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
