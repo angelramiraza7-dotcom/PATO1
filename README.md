@@ -5,7 +5,7 @@
 ### [UN PATO MUY AVENTURERO]
 
 ![Estado](https://img.shields.io/badge/estado-en%20desarrollo-yellow)
-![Motor](https://img.shields.io/badge/motor-[Unity%20/%20Godot%20/%20otro]-blue)
+![Motor](https://img.shields.io/badge/motor-Unity%20-blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-[PC%20/%20Web]-green)
 
 </div>
